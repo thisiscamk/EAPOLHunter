@@ -23,7 +23,7 @@ Every 5 minutes the script cycles through channels 1–11 (2.4 GHz). This means 
 ## Usage
 
 ```
-sudo python3 eapol_handler-7.py <interface> [bssid]
+sudo python3 eapol_hunter.py <interface> [bssid]
 ```
 
 | Argument | Description |
@@ -35,10 +35,10 @@ sudo python3 eapol_handler-7.py <interface> [bssid]
 
 ```bash
 # Capture from all APs on all channels
-sudo python3 eapol_handler-7.py wlan0mon
+sudo python3 eapol_hunter.py wlan0mon
 
 # Capture only from a specific AP
-sudo python3 eapol_handler-7.py wlan0mon AA:BB:CC:DD:EE:FF
+sudo python3 eapol_hunter.py wlan0mon AA:BB:CC:DD:EE:FF
 ```
 
 ### Putting your card into monitor mode
